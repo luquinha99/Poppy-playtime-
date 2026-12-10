@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poppy Playtime - Site de Fã</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: Arial, sans-serif; background: #12081f; color: #f2e9ff; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #ff2e63, #6a1b9a); text-align: center; padding: 60px 20px; }
+    header h1 { font-size: 3rem; text-shadow: 3px 3px 0 #000; }
+    header p { font-size: 1.2rem; margin-top: 10px; }
+    nav { background: #000; text-align: center; padding: 12px; position: sticky; top: 0; }
+    nav a { color: #ffd23f; text-decoration: none; margin: 0 14px; font-weight: bold; }
+    nav a:hover { color: #ff2e63; }
+    section { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+    h2 { color: #ff2e63; margin-bottom: 16px; font-size: 2rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .card { background: #1f1033; border: 2px solid #6a1b9a; border-radius: 12px; padding: 20px; transition: transform 0.2s; }
+    .card:hover { transform: translateY(-6px); border-color: #ff2e63; }
+    .card h3 { color: #ffd23f; margin-bottom: 8px; }
+    footer { background: #000; text-align: center; padding: 24px; font-size: 0.85rem; color: #aaa; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Poppy Playtime</h1>
+  <p>Bem-vindo à fábrica da Playtime Co. Você tem coragem de entrar?</p>
+</header>
+
+<nav>
+  <a href="#sobre">Sobre</a>
+  <a href="#personagens">Personagens</a>
+  <a href="#capitulos">Capítulos</a>
+</nav>
+
+<section id="sobre">
+  <h2>Sobre o jogo</h2>
+  <p>Poppy Playtime é um jogo de terror e quebra-cabeças criado pela Mob Entertainment. Você explora uma fábrica de brinquedos abandonada, resolve enigmas com a ajuda de uma mão de garra chamada GrabPack e tenta escapar de brinquedos nada amigáveis.</p>
+</section>
+
+<section id="personagens">
+  <h2>Personagens</h2>
+  <div class="grid">
+    <div class="card"><h3>Huggy Wuggy</h3><p>O brinquedo azul de braços compridos e sorriso enorme que persegue o jogador.</p></div>
+    <div class="card"><h3>Kissy Missy</h3><p>A versão rosa de Huggy Wuggy.</p></div>
+    <div class="card"><h3>Mommy Long Legs</h3><p>Uma aranha-brinquedo de pernas gigantes e muito brincalhona.</p></div>
+    <div class="card"><h3>Poppy</h3><p>A boneca de porcelana que guarda muitos segredos da fábrica.</p></div>
+    <div class="card"><h3>CatNap</h3><p>O misterioso gato roxo sonolento que aparece nos capítulos mais novos.</p></div>
+  </div>
+</section>
+
+<section id="capitulos">
+  <h2>Capítulos</h2>
+  <div class="grid">
+    <div class="card"><h3>Capítulo 1</h3><p>Uma Apertada de Mão: o começo da aventura na fábrica.</p></div>
+    <div class="card"><h3>Capítulo 2</h3><p>Fly in a Web: o jogo com Mommy Long Legs.</p></div>
+    <div class="card"><h3>Capítulo 3</h3><p>Deep Sleep: a história continua com CatNap.</p></div>
+    <div class="card"><h3>Capítulo 4</h3><p>Safe Haven: mais segredos sobre a Playtime Co.</p></div>
+  </div>
+</section>
+
+<footer>
+  Site de fã não oficial. Poppy Playtime pertence à Mob Entertainment.
+</footer>
+
+</body>
+</html>
